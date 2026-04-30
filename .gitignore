@@ -1,0 +1,24 @@
+# Unity generated folders
+Library/
+Logs/
+UserSettings/
+Obj/
+Temp/
+Build/
+Builds/
+
+# Unity Collab (if not using it)
+collabIGNORE
+
+# Visual Studio / IDE files
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+
+# OS files
+.DS_Store
+Thumbs.db
